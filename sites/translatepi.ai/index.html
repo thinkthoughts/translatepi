@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width,initial-scale=1" name="viewport"/>
   <meta content="#090a0d" name="theme-color"/>
-  <meta content="Reading Point mathematical research: exact rational integration and bounded prime gaps, a structural reformulation of the Riemann Hypothesis, the General Divisor Theorem, and independent formal verification with RLT and RLT-RV." name="description"/>
+  <meta content="Reading Point mathematical research: exact rational integration and bounded prime gaps, a structural reformulation of the Riemann Hypothesis, the General Divisor Theorem, spherical exclusion in continuum mechanics, and independent formal verification with RLT and RLT-RV." name="description"/>
   <title>
    Mathematical Research &middot; translatepi.ai
   </title>
@@ -40,8 +40,11 @@
     </a>
     <nav aria-label="Main navigation" class="nav">
      <a href="#research">Research</a>
+     <a href="https://sister.now/">sister.now &nearrow;</a>
      <a href="#bgp212">Prime gaps</a>
      <a href="/RH/">Riemann Hypothesis</a>
+     <a href="#gdt">GDT</a>
+     <a href="#monoclinic">Mechanics</a>
      <a href="#methods">Verification</a>
      <a href="https://github.com/thinkthoughts/translatepi">GitHub &nearrow;</a>
     </nav>
@@ -52,6 +55,7 @@
     <div class="eyebrow">Reading Point &middot; Pi&pi;&Pi;</div>
     <h1 id="main-title">Mathematical research</h1>
     <p class="subtitle">From written mathematical claims to exact specifications, formal proofs and independently auditable evidence. Explore our research manuscripts, Lean developments and verification infrastructure.</p>
+    <p class="quiet"><a href="https://sister.now/">sister.now</a> is the shared Reading Level Test entry point and local workspace; each research domain keeps its own publications, source repositories and verification records.</p>
    </section>
    <section id="research" class="research-grid" aria-label="Mathematical research">
     <article class="card research-card">
@@ -77,13 +81,42 @@
       <a class="button alt" href="/RH/">RH research &amp; correspondence</a>
      </div>
     </article>
-    <article class="card research-card">
-     <div class="status">Lean formalization</div>
+    <article class="card research-card" id="gdt">
+     <div class="status">Mathematical theorem &middot; Lean formalization</div>
      <h2>General Divisor Theorem</h2>
-     <p>Exact counting and density for integers satisfying residue and coprimality constraints, including minimal periods and correction factors.</p>
-     <p class="research-scope">The source manuscript and formal Challenge/Solution pair are available in the repository. The multi-shift development connects to our bounded-prime-gap formalization.</p>
+     <p>Exact counting and density for integers satisfying residue and coprimality constraints, including minimal periods and correction factors. Original mathematical specification by Dan Hawkley / thinkthoughts.</p>
+     <p class="research-scope">The March 2026 exploratory manuscript reported a 24/25 limit that did not hold. The corrected primorial result is C(m) = m/φ(m) for the specified admissible squarefree conditioning moduli; C(6) = 3. The general divisor theorem extends the exact counting framework.</p>
+     <p class="research-scope">The independent formalization led by Volkan Dağlı connects the original specification to machine-checked Lean statements. Its v3.1.0 archive and concept DOI are linked separately.</p>
      <div class="actions">
-      <a class="button alt" href="https://github.com/thinkthoughts/general-divisor-theorem">Theorem and Lean source</a>
+      <a class="button" href="https://antiviolence.ai/gdt.pdf">GDT manuscript (PDF)</a>
+      <a class="button alt" href="https://github.com/thinkthoughts/general-divisor-theorem">Our Lean source</a>
+      <a class="button alt" href="https://goodmath.app/persist.pdf">Historical draft (PDF)</a>
+      <a class="button alt" href="https://github.com/thinkthoughts/mathematical-basis/blob/main/papers/density-correction/paper.md">Corrected primorial result</a>
+      <a class="button alt" href="https://doi.org/10.5281/zenodo.23316068">Dağlı formalization (Zenodo)</a>
+      <a class="button alt" href="https://doi.org/10.5281/zenodo.24663045">Pinned release v3.1.0</a>
+     </div>
+    </article>
+    <article class="card research-card" id="monoclinic">
+     <div class="status">Independent proof &middot; Release 003B</div>
+     <h2>Spherical Exclusion &mdash; Theorem A.2</h2>
+     <p>An independent moving-frame proof and Lean 4 formalization of a theorem in John A. Evans's <em>Universal Deformations of Incompressible Monoclinic Solids</em> (University of Colorado Boulder).</p>
+     <p class="research-scope">Separate VPS replay: nine stages passed, 190 declarations across stages and 27 rejected proof mutations. The spherical case is formalized; the full classification and wider intrinsic curvature proof remain outside the completed Lean scope. No author endorsement is claimed.</p>
+     <div class="actions">
+      <a class="button" href="https://rlt-fro.now/RLT-MONOCLINIC/Spherical-Exclusion-Theorem-A2.pdf">Read two-page note (PDF)</a>
+      <a class="button alt" href="https://rlt-fro.now/RLT-MONOCLINIC/">Research and verification</a>
+      <a class="button alt" href="https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/blob/33a481ee7f978968c83fe0db9c82b553905501b8/rlt/monoclinic-002i/Review.lean#L67">Lean theorem</a>
+      <a class="button alt" href="https://github.com/thinkthoughts/Incompressible_Monoclinic_Classification_PreLean/tree/559059627898563df275395f361c882ab58d20a9/rlt/monoclinic-003b">Pinned replay record</a>
+     </div>
+    </article>
+    <article class="card research-card" id="basis">
+     <div class="status">Proof and computation &middot; mathematical basis</div>
+     <h2>Mathematical Basis</h2>
+     <p>Source-audited mathematical statements, with a general specification, proof, executable check and recorded result for each.</p>
+     <p class="research-scope">Three recorded results: residue-conditioned primorial density (MB_0001), distinct unit-group quotients modulo 30 (MB_0002), and classification of alternative octonion orientations on the Fano plane (MB_0003). Manuscripts and proofs are at draft or repository stage.</p>
+     <div class="actions">
+      <a class="button alt" href="https://github.com/thinkthoughts/mathematical-basis">Browse statements and proofs</a>
+      <a class="button alt" href="https://github.com/thinkthoughts/mathematical-basis/blob/main/proofs/MB_0002_UNIT_GROUP_QUOTIENTS.md">Unit-group proof</a>
+      <a class="button alt" href="https://github.com/thinkthoughts/mathematical-basis/blob/main/proofs/MB_0003_FANO_ORIENTATIONS.md">Fano orientations proof</a>
      </div>
     </article>
     <article class="card research-card" id="methods">
@@ -95,6 +128,7 @@
       <a class="button alt" href="https://github.com/thinkthoughts/rlt">RLT kernel</a>
       <a class="button alt" href="https://github.com/thinkthoughts/rlt-rv">RLT-RV</a>
       <a class="button alt" href="https://formalize.now/RH">RH verification reading point</a>
+      <a class="button alt" href="https://rlt-fro.now/">RLT-FRO research archive</a>
      </div>
     </article>
    </section>
@@ -881,7 +915,7 @@
      &copy; 2026 Reading Point &middot; translatepi.ai
     </span>
     <span>
-     <a href="#research">Research overview</a> &middot; <a href="/RH/">RH</a> &middot; <a href="https://github.com/thinkthoughts/rlt-rv">RLT-RV</a> &middot; Pi&pi;&Pi;
+     <a href="https://sister.now/">sister.now</a> &middot; <a href="#research">Research overview</a> &middot; <a href="/RH/">RH</a> &middot; <a href="https://github.com/thinkthoughts/rlt-rv">RLT-RV</a> &middot; Pi&pi;&Pi;
     </span>
    </div>
   </footer>
