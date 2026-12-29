@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="How our translatepi.ai invariance-and-projection reformulation of RH connects to Mathlib’s formal Riemann Hypothesis statement, with an explicit roadmap for RLT correspondence verification." name="description"/><title>RH · From translatepi.ai to Lean · RLT</title><style>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="RLT-RH-001: a Lean-checked equivalence between the structural projection formulation and Mathlib’s RiemannHypothesis, with scope-qualified independent replay acceptance. Not a proof of RH." name="description"/><title>RH · From translatepi.ai to Lean · RLT</title><style>
 :root{color-scheme:light;--bg:#f8f8f5;--paper:#fff;--ink:#1d2928;--sub:#536260;--line:#dce2de;--accent:#246660;--light:#eaf2ee;--max:1050px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
 header,main,footer{max-width:var(--max);margin:auto;padding-left:28px;padding-right:28px}header{padding-top:28px;padding-bottom:20px;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.brand{font-size:1.05rem;letter-spacing:-.035em;font-weight:350;color:var(--ink);text-decoration:none}.navlinks{display:flex;gap:15px;flex-wrap:wrap;font-size:.84rem}.navlinks a{color:var(--sub)}.navlinks a.active{color:var(--accent);font-weight:700}
@@ -14,8 +14,8 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 </style></head><body><header><nav aria-label="RH site navigation" class="nav"><a class="brand" href="https://translatepi.ai/">translatepi.ai</a><div class="navlinks"><a class="" href="https://carbondioxide.now/RH">carbondioxide.now/RH</a><a class="" href="https://formalize.now/RH">formalize.now/RH</a><a class="active" href="https://translatepi.ai/RH">translatepi.ai/RH</a></div></nav></header><main>
 <div class="hero">
 <div class="eyebrow">03 / Mathematical translation · PiπΠ</div>
-<h1>How does our RH connect to Lean's RH?</h1>
-<p class="lead">We wrote a structural reformulation of the Riemann Hypothesis using invariance and projection. Lean formalizes a precise mathematical statement of RH. This page traces the mathematical connection and the checks that preserve the meaning of both statements.</p>
+<h1>Our RH formulation, checked in Lean.</h1>
+<p class="lead">Our structural reformulation of the Riemann Hypothesis now has a Lean theorem connecting it to Mathlib’s exact declaration. RLT-RH-001 records the written definitions, the correspondence proof and its independently reproduced verification evidence.</p>
 </div>
 <article class="manuscript" aria-labelledby="manuscript-title">
   <div class="manuscript-copy">
@@ -27,10 +27,10 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 </article>
 <div aria-label="Three parts of the comparison" class="path">
 <article class="panel"><div class="tag">Our writing</div><h3>Invariance + projection</h3><p>Our definitions of <code>left4</code>, <code>left5</code> and <code>lift5</code> select zeros on the critical line.</p></article>
-<article class="panel"><div class="tag">Mathematical claim</div><h3>Same RH?</h3><p>Prove that our set equality says exactly that every nontrivial zero has real part ½.</p></article>
-<article class="panel"><div class="tag">Formal verification</div><h3>Mathlib + RLT</h3><p>Compare with the exact Lean declaration and record its definitions, assumptions, and proof artifacts.</p></article>
+<article class="panel"><div class="tag">Mathematical claim</div><h3>Same RH?</h3><p>The set equality says exactly that every nontrivial zero has real part ½.</p></article>
+<article class="panel"><div class="tag">Formal verification</div><h3>Mathlib + RLT</h3><p>The Lean companion proves the correspondence with Mathlib’s exact declaration and records its assumptions and proof artifacts.</p></article>
 </div>
-<div class="status"><b>Status · Mathematical equivalence established; formal correspondence planned</b><p>The manuscript proves equivalence between the projection equality and the critical-strip formulation by definition. The proposed RLT-RH-001 milestone connects this formulation to Mathlib’s exact declaration. Independent verification of that correspondence remains pending; the external Lean proof of RH is a separate result.</p></div>
+<div class="status" id="acceptance"><b>RLT-RH-001 · Scope-qualified independent acceptance · December 29, 2026</b><p>Lean proves <strong style="display:inline;letter-spacing:normal">Z = left5(Z) ↔ RiemannHypothesis</strong> without assuming RH. Independent Linux VPS replay reproduced all 12 registered statements and 33 amended controls, with zero deviations. This is an equivalence of propositions, not a proof of RH itself. Full RLT-RV assurance remains deferred.</p><p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">Independent acceptance record</a><a href="https://github.com/thinkthoughts/rlt/blob/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion/RLTRH001/Bridge.lean">Read theorem R3 in Lean</a><a href="https://github.com/thinkthoughts/rlt/tree/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion">Frozen companion</a></p></div>
 <section id="our-rh"><div class="eyebrow">01 / The paper</div><h2>What we already wrote</h2>
 <p>In <a href="https://translatepi.ai/rh.pdf"><em>A Structural Reformulation of the Riemann Hypothesis via Invariance and Projection</em></a> (version 2), we introduced three names for operations on complex numbers and the nontrivial zeros of the zeta function. The manuscript establishes a structural reformulation and an elementary equivalence argument for the critical-strip statement, not a proof of RH itself.</p>
 <div class="formula"><small>Nontrivial zeros</small><div class="equiv">Z = { s ∈ ℂ : ζ(s) = 0 and 0 &lt; Re(s) &lt; 1 }</div></div>
@@ -44,39 +44,54 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 <section id="equivalence"><div class="eyebrow">02 / Exact mathematical connection</div><h2>Two expressions, one proposition</h2>
 <div class="formula"><small>Our projection form</small><div class="equiv">Z = left5(Z)</div></div>
 <div class="formula"><small>Conventional RH form</small><div class="equiv">∀s ∈ ℂ, (ζ(s) = 0 ∧ 0 &lt; Re(s) &lt; 1) → Re(s) = ½</div></div>
-<p>Where <code>left5(Z)</code> is defined as the subset of <code>Z</code> whose elements have real part ½, the equality means every element of <code>Z</code> satisfies that condition. Unfolding the definitions establishes equivalence between these two expressions. The externally verified RH proof addresses the mathematical proposition itself.</p>
-<p class="note">The equivalence above is definitional. Mathlib’s exact <code>RiemannHypothesis</code> instead excludes the trivial zeros and the pole at 1 explicitly. Bridging the two forms also requires the appropriate zero-location results, as well as matching zeta-function definitions and quantifiers.</p>
+<p>Where <code>left5(Z)</code> is defined as the subset of <code>Z</code> whose elements have real part ½, the equality means every element of <code>Z</code> satisfies that condition. Unfolding the definitions establishes equivalence between these two expressions. This does not establish that either equivalent proposition is true.</p>
+<p class="note">The equivalence above is definitional. Mathlib’s exact <code>RiemannHypothesis</code> excludes the trivial zeros and the point 1 explicitly. Its total zeta function assigns a nonzero value at 1. The companion uses two existing Mathlib zero-location results to bridge the forms, with matching zeta-function definitions and quantifiers.</p>
 </section>
-<section id="lean"><div class="eyebrow">03 / Correspondence target</div><h2>What would connect this to Lean?</h2>
-<p>The target is Mathlib's exact <code>RiemannHypothesis</code> proposition. Our next step is a small Lean companion proving their equivalence under explicitly registered definitions.</p>
-<table class="compare"><thead><tr><th>Our formulation</th><th>Lean correspondence obligation</th></tr></thead><tbody>
-<tr><td>left4</td><td>Show the chosen projection agrees with the formal real-part operation.</td></tr>
-<tr><td>Z</td><td>Relate the critical-strip zero set to Mathlib’s exact exclusions for trivial zeros and the pole using the necessary zero-location lemmas.</td></tr>
-<tr><td>left5</td><td>Define critical-line selection and prove its membership condition.</td></tr>
-<tr><td>lift5</td><td>Identify the predicate with the critical-line real-part equality.</td></tr>
-<tr><td>Z = left5(Z)</td><td>Prove an <code>↔</code> theorem relating our formulation to the actual <code>RiemannHypothesis</code> declaration.</td></tr>
-<tr><td>RLT record</td><td>Pin the written source, formal definitions, exact declaration, dependencies, and checker output.</td></tr>
+<section id="lean"><div class="eyebrow">03 / Formal correspondence</div><h2>The exact Lean theorem</h2>
+<p>At Lean 4.37.1 and Mathlib <a href="https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"><code>58f6e1a</code></a>, the companion establishes the following theorem in the namespace <code>RLT.RH001</code>.</p>
+<div class="formula"><small>R3 · <a href="https://github.com/thinkthoughts/rlt/blob/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion/RLTRH001/Bridge.lean">Frozen Lean source</a></small><pre style="font:1rem/1.6 ui-monospace,monospace;margin:0;white-space:pre;overflow-x:auto"><code>theorem R3 : Z = left5 Z ↔ RiemannHypothesis :=
+  R4 riemannZeta zeta_N1 zeta_N2</code></pre></div>
+<p>R4 is a bridge for arbitrary functions satisfying two zero-location conditions. It does not depend on zeta or RH. Instantiating it with Mathlib’s zeta function and its registered zero-location theorems proves R3. The amended controls include functions with zeros off the critical line, so the bridge does not assume RH.</p>
+<table class="compare"><thead><tr><th>Our formulation</th><th>Checked Lean correspondence</th></tr></thead><tbody>
+<tr><td>left4</td><td>The real-part map <code>Complex.re</code>.</td></tr>
+<tr><td>Z</td><td>The open critical-strip zeros of Mathlib’s <code>riemannZeta</code>.</td></tr>
+<tr><td>left5</td><td>Selection of members of any set of complex numbers satisfying the critical-line condition.</td></tr>
+<tr><td>lift5</td><td>The predicate that the real part equals one half.</td></tr>
+<tr><td>Z = left5(Z)</td><td>Equivalent to the exact Mathlib <code>RiemannHypothesis</code> declaration, with no extra hypothesis.</td></tr>
+<tr><td>RLT record</td><td>Frozen written source, definitions, declaration identity, proof dependencies, and checker evidence.</td></tr>
 </tbody></table>
-<p><strong>Current milestone:</strong> the paper provides the mathematical equivalence. The Lean companion and RLT correspondence record are proposed verification artifacts under RLT-RH-001.</p>
+<p class="note">The definitions are specific to RLT-RH-001; shared names alone do not establish correspondence with other RLT definitions.</p>
 </section>
-<section id="roadmap"><div class="eyebrow">04 / Research roadmap</div><h2>How we will test the connection</h2>
-<div class="timeline">
-<div class="step"><div><strong>Register the written definitions.</strong><p>Record <code>left4</code>, <code>left5</code>, <code>lift5</code>, their domains, and the original paper's wording with stable source identities.</p></div></div>
-<div class="step"><div><strong>Write the Lean companion.</strong><p>Express the operators, prove the definitional equivalence, and separately prove correspondence with the exact Mathlib RH proposition using the necessary zero-location lemmas.</p></div></div>
-<div class="step"><div><strong>Reproduce and compare checks.</strong><p>Run Lean, inspect declaration assumptions, and submit frozen evidence for independent RLT-RV verification, recording backend coverage and limitations.</p></div></div>
-<div class="step"><div><strong>Record the RLT reading point.</strong><p>Record the kernel-checked proposition, the registered translation, and the provenance of the external RH verification as separately inspectable results.</p></div></div>
+<section id="roadmap"><div class="eyebrow">04 / Independent replay</div><h2>What was checked</h2>
+<p>The frozen developer candidate <code>e558a76</code> was reproduced on an independent Linux VPS. The acceptance record <code>6603f378</code> binds the replay to the registered source, statements and export digests.</p>
+<table class="compare"><thead><tr><th>Check</th><th>Independent result</th></tr></thead><tbody>
+<tr><td>Lean statements</td><td>12 of 12; exact statement identities reproduced.</td></tr>
+<tr><td>Amended controls</td><td>33 of 33 as predicted; no deviations.</td></tr>
+<tr><td>OxiLean</td><td>59,745 solution records verified; zero rejected or unsupported.</td></tr>
+<tr><td>Nanoda</td><td>61,897 solution declarations verified. Separate reviewer coverage checks of solution, controls and submissions matched 185,865 declaration verdicts with no missing, extra, duplicate or nonverified entries.</td></tr>
+<tr><td>Lean comparator</td><td>Successful statement and axiom checks; supplementary run without its sandbox.</td></tr>
+<tr><td>Evidence integrity</td><td>All 49 sealed files verified; challenge and solution export digests reproduced exactly.</td></tr>
+</tbody></table>
+<p><strong>Accepted axioms:</strong> <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>, checked by statement in the companion audit.</p>
+<p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">Read the complete acceptance and limitations</a><a href="https://github.com/thinkthoughts/rlt/blob/5d63de7e78f6825aa19b45086c1854c2af28e185/research/rlt-rh-001/REPORT.md">Developer report</a><a href="https://github.com/thinkthoughts/rlt/blob/d737f9d9585041fbc6d148c4f1fb8b18611faf06/research/rlt-rh-001/REGISTRATION.md">Original preregistration</a></p>
+</section>
+<section id="boundaries"><div class="eyebrow">05 / Results and scope</div><h2>What this establishes — and what it does not</h2>
+<div class="cols">
+<article class="panel"><h3>Accepted correspondence</h3><p>The manuscript’s equality is equivalent to Mathlib’s exact RH proposition. The independent replay and amended controls are accepted within the registered scope.</p></article>
+<article class="panel"><h3>RH itself</h3><p>RLT-RH-001 proves neither side of the equivalence. External RH proof claims are separate research records; they were not used or independently replayed by this companion.</p></article>
 </div>
-</section>
-<section id="boundaries"><div class="eyebrow">05 / Results and scope</div><h2>What each result establishes</h2>
-<p>Our paper establishes a structural formulation of the critical-line condition through <code>left4</code>, <code>left5</code>, and <code>lift5</code>. The Lean RH development provides an external formal proof record. The proposed Lean companion aims to establish the exact mathematical correspondence between our formulation and Mathlib’s declaration. RLT will preserve the written sources, definitions, proof dependencies, and checker results. PiπΠ organizes the reading points of imagination, expression, and verified constraints.</p>
-<p class="statusline"><span class="pill">Already written</span> Structural RH reformulation and its elementary equivalence argument. <span class="pill">Proposed</span> Lean companion and auditable RLT translation. <span class="pill">External</span> RH Lean proof and verification claims, subject to their original sources.</p>
-<p class="links"><a href="https://formalize.now/RH">Formal verification reading point</a><a href="https://carbondioxide.now/RH">Physical correspondence reading point</a><a href="https://github.com/thinkthoughts/rlt">RLT source code</a><a href="https://github.com/thinkthoughts/rlt-rv">RLT-RV independent verification</a></p>
+<p><strong>Retained limits:</strong> OxiLean’s strict comparison remains FAIL / NOT ESTABLISHED (five records differ in generated bound-variable names; the separate Lean comparator succeeded). The deliberately interrupted run remains BLOCKED. The RLT-RV adapter missed planted axiom-identity and literal-dependency defects A04 and A05. Full RLT-RV assurance awaits RV-DEV-017, RV-DEV-018 and applicable remaining gates. The replay engines share Lean’s exporter and elaborator.</p>
+<p class="note">The acceptance is scope-qualified, not a general validation of every checker or an expansion of the RLT kernel. The registered source and frozen evidence remain unchanged.</p>
+<p class="links"><a href="https://formalize.now/RH">Formal verification reading point</a><a href="https://carbondioxide.now/RH">Physical correspondence reading point</a><a href="https://sister.now/research.html">Decentralized research directory</a><a href="https://github.com/thinkthoughts/rlt-rv">RLT-RV</a></p>
 </section>
 <section id="sources"><div class="eyebrow">Sources / Verification</div><h2>Read the originals</h2>
 <p><a href="https://translatepi.ai/rh.pdf">Our manuscript — Version 2 (PDF)</a></p>
 <p><a href="https://github.com/thinkthoughts/rlt/blob/main/docs/RLT-ROADMAP-001.md">RLT roadmap — milestone M-G</a></p>
 <p><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean and Mathlib community statement</a></p>
 <p><a href="https://www.claymath.org/millennium/Riemann-Hypothesis/">Clay Mathematics Institute: the RH problem</a></p>
-<p class="note">Our source paper: <em>A Structural Reformulation of the Riemann Hypothesis via Invariance and Projection</em>. The Lean companion and RLT correspondence record are the next planned verification deliverables.</p>
+<p><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">RLT-RH-001 — independent acceptance record (December 29, 2026)</a></p>
+<p><a href="https://github.com/thinkthoughts/rlt/tree/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion">Frozen Lean companion and challenge</a></p>
+<p><a href="https://github.com/thinkthoughts/rlt/blob/5d63de7e78f6825aa19b45086c1854c2af28e185/research/rlt-rh-001/REPORT.md">Developer report and replay evidence</a></p>
+<p class="note">The v2 manuscript remains unchanged. The RLT-RH-001 record supplies the formal correspondence and scope-qualified independent acceptance proposed in that manuscript.</p>
 </section>
-</main><footer>translatepi.ai / RH · RLT Reading Level Test · Connection roadmap · Updated December 2026</footer></body></html>
+</main><footer>translatepi.ai / RH · RLT Reading Level Test · RLT-RH-001 correspondence · Updated December 29, 2026</footer></body></html>
