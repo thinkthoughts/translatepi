@@ -47,6 +47,16 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 <p>Where <code>left5(Z)</code> is defined as the subset of <code>Z</code> whose elements have real part ½, the equality means every element of <code>Z</code> satisfies that condition. Unfolding the definitions establishes equivalence between these two expressions. This does not establish that either equivalent proposition is true.</p>
 <p class="note">The equivalence above is definitional. Mathlib’s exact <code>RiemannHypothesis</code> excludes the trivial zeros and the point 1 explicitly. Its total zeta function assigns a nonzero value at 1. The companion uses two existing Mathlib zero-location results to bridge the forms, with matching zeta-function definitions and quantifiers.</p>
 </section>
+<section id="idempotence"><div class="eyebrow">Math note 01</div><h2>Idempotence is not the RH fixed point</h2>
+<p>Let C = {s ∈ ℂ : Re(s) = ½} and P(A) = left5(A) = A ∩ C. This is set selection: it retains members already on the critical line; it does not move a complex number to the line.</p>
+<div class="cols">
+<article class="panel"><h3>Idempotence · Every set</h3><div class="formula" style="margin:16px 0;padding:14px"><span class="equiv">P(P(A)) = P(A)</span></div><p>Applying the same selection twice changes nothing after the first pass, because (A ∩ C) ∩ C = A ∩ C. This is unconditional.</p></article>
+<article class="panel"><h3>Fixed point · The zero set Z</h3><div class="formula" style="margin:16px 0;padding:14px"><span class="equiv">Z = P(Z) ⇔ RH</span></div><p>The original set of strip zeros must already satisfy the critical-line constraint. This is the accepted formal equivalence, not a proof of RH.</p></article>
+</div>
+<p>For an arbitrary set A = {¼, ½} (embedded in ℂ), the first selection gives {½}, and the second gives {½} again. The selector is idempotent even though A is not a fixed point. This example makes no claim about zeta zeros.</p>
+<p class="note">The general idempotence result is an elementary mathematical corollary of the frozen definition, not a separately registered or independently replayed S6 theorem. The scope-qualified acceptance of R3 is unchanged, including the strict OxiLean comparison failure and deferred full RLT-RV assurance.</p>
+<p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/917c932bf3b0e5be418aa733a0a38c373d709a1f/research/rlt-rh-001/MATH-NOTE-01.md">Read Math Note 01 and proof</a><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">S6 acceptance record</a></p>
+</section>
 <section id="lean"><div class="eyebrow">03 / Formal correspondence</div><h2>The exact Lean theorem</h2>
 <p>At Lean 4.37.1 and Mathlib <a href="https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"><code>58f6e1a</code></a>, the companion establishes the following theorem in the namespace <code>RLT.RH001</code>.</p>
 <div class="formula"><small>R3 · <a href="https://github.com/thinkthoughts/rlt/blob/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion/RLTRH001/Bridge.lean">Frozen Lean source</a></small><pre style="font:1rem/1.6 ui-monospace,monospace;margin:0;white-space:pre;overflow-x:auto"><code>theorem R3 : Z = left5 Z ↔ RiemannHypothesis :=
