@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="RLT-RH-001: a Lean-checked equivalence between the structural projection formulation and Mathlib’s RiemannHypothesis, with scope-qualified independent replay acceptance. Not a proof of RH." name="description"/><title>RH · From translatepi.ai to Lean · RLT</title><style>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="RLT-RH-001: a Lean-checked equivalence between the structural projection formulation and Mathlib’s RiemannHypothesis, with scope-qualified independent replay acceptance and mathematical boundaries." name="description"/><title>RH · From translatepi.ai to Lean · RLT</title><style>
 :root{color-scheme:light;--bg:#f8f8f5;--paper:#fff;--ink:#1d2928;--sub:#536260;--line:#dce2de;--accent:#246660;--light:#eaf2ee;--max:1050px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
 header,main,footer{max-width:var(--max);margin:auto;padding-left:28px;padding-right:28px}header{padding-top:28px;padding-bottom:20px;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.brand{font-size:1.05rem;letter-spacing:-.035em;font-weight:350;color:var(--ink);text-decoration:none}.navlinks{display:flex;gap:15px;flex-wrap:wrap;font-size:.84rem}.navlinks a{color:var(--sub)}.navlinks a.active{color:var(--accent);font-weight:700}
@@ -14,25 +14,25 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 </style></head><body><header><nav aria-label="RH site navigation" class="nav"><a class="brand" href="https://translatepi.ai/">translatepi.ai</a><div class="navlinks"><a class="" href="https://carbondioxide.now/RH">carbondioxide.now/RH</a><a class="" href="https://formalize.now/RH">formalize.now/RH</a><a class="active" href="https://translatepi.ai/RH">translatepi.ai/RH</a></div></nav></header><main>
 <div class="hero">
 <div class="eyebrow">03 / Mathematical translation · PiπΠ</div>
-<h1>Our RH formulation, checked in Lean.</h1>
-<p class="lead">Our structural reformulation of the Riemann Hypothesis now has a Lean theorem connecting it to Mathlib’s exact declaration. RLT-RH-001 records the written definitions, the correspondence proof and its independently reproduced verification evidence.</p>
+<h1>A structural reformulation of the Riemann Hypothesis</h1>
+<p class="lead">RLT-RH-001 connects the fixed-point formulation of the Riemann Hypothesis to Mathlib’s exact declaration. This research records the mathematical definitions, the correspondence proof and its independently reproduced verification evidence.</p>
 </div>
 <article class="manuscript" aria-labelledby="manuscript-title">
   <div class="manuscript-copy">
     <div class="tag">Research manuscript · Version 3 · Accepted December 31, 2026</div>
     <h2 id="manuscript-title">A Structural Reformulation of the Riemann Hypothesis via Invariance and Projection</h2>
-    <p>A reformulation of RH, not a proof of RH. The accepted revision includes the exact Lean correspondence, verification scope, idempotence and supplementary developer checks. Version 2 remains the source of record for the frozen Lean statements.</p>
+    <p>The accepted revision includes the exact Lean correspondence, selector idempotence, verification scope and supplementary developer checks. Version 2 remains the source of record for the frozen Lean statements.</p>
   </div>
   <a class="pdf-link" href="https://translatepi.ai/rh.pdf">Read v3 manuscript (PDF)</a>
 </article>
 <div aria-label="Three parts of the comparison" class="path">
-<article class="panel"><div class="tag">Our writing</div><h3>Invariance + projection</h3><p>Our definitions of <code>left4</code>, <code>left5</code> and <code>lift5</code> select zeros on the critical line.</p></article>
-<article class="panel"><div class="tag">Mathematical claim</div><h3>Same RH?</h3><p>The set equality says exactly that every nontrivial zero has real part ½.</p></article>
+<article class="panel"><div class="tag">Written formulation</div><h3>Invariance + projection</h3><p>The real-part map <code>left4</code>, the predicate <code>lift5</code> and the set selector <code>left5</code> distinguish three mathematical types.</p></article>
+<article class="panel"><div class="tag">Mathematical claim</div><h3>Critical-line condition</h3><p>The set equality says exactly that every nontrivial zero has real part ½.</p></article>
 <article class="panel"><div class="tag">Formal verification</div><h3>Mathlib + RLT</h3><p>The Lean companion proves the correspondence with Mathlib’s exact declaration and records its assumptions and proof artifacts.</p></article>
 </div>
-<div class="status" id="acceptance"><b>RLT-RH-001 · Scope-qualified independent acceptance · December 29, 2026</b><p>Lean proves <strong style="display:inline;letter-spacing:normal">Z = left5(Z) ↔ RiemannHypothesis</strong> without assuming RH. Independent Linux VPS replay reproduced all 12 registered statements and 33 amended controls, with zero deviations. This is an equivalence of propositions, not a proof of RH itself. Full RLT-RV assurance remains deferred.</p><p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">Independent acceptance record</a><a href="https://github.com/thinkthoughts/rlt/blob/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion/RLTRH001/Bridge.lean">Read theorem R3 in Lean</a><a href="https://github.com/thinkthoughts/rlt/tree/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion">Frozen companion</a></p></div>
-<section id="our-rh"><div class="eyebrow">01 / The paper</div><h2>What we already wrote</h2>
-<p>In <a href="https://translatepi.ai/rh-v2.pdf"><em>A Structural Reformulation of the Riemann Hypothesis via Invariance and Projection</em></a> (version 2), we introduced three names for operations on complex numbers and the nontrivial zeros of the zeta function. The manuscript establishes a structural reformulation and an elementary equivalence argument for the critical-strip statement, not a proof of RH itself.</p>
+<div class="status" id="acceptance"><b>RLT-RH-001 · Scope-qualified independent acceptance · December 29, 2026</b><p>Lean proves <strong style="display:inline;letter-spacing:normal">Z = left5(Z) ↔ RiemannHypothesis</strong> as an unconditional equivalence. Independent Linux VPS replay reproduced all 12 registered statements and 33 amended controls, with zero deviations. Full RLT-RV assurance remains deferred.</p><p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">Independent acceptance record</a><a href="https://github.com/thinkthoughts/rlt/blob/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion/RLTRH001/Bridge.lean">Read theorem R3 in Lean</a><a href="https://github.com/thinkthoughts/rlt/tree/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion">Frozen companion</a></p></div>
+<section id="our-rh"><div class="eyebrow">01 / The paper</div><h2>Definitions from the manuscript</h2>
+<p>In <a href="https://translatepi.ai/rh-v2.pdf"><em>A Structural Reformulation of the Riemann Hypothesis via Invariance and Projection</em></a> (version 2), we defined three operations and predicates involving complex numbers and the nontrivial zeros of the zeta function. An elementary argument establishes equivalence of the structural reformulation and the critical-strip statement.</p>
 <div class="formula"><small>Nontrivial zeros</small><div class="equiv">Z = { s ∈ ℂ : ζ(s) = 0 and 0 &lt; Re(s) &lt; 1 }</div></div>
 <div class="cols">
 <article class="panel"><h3>left4(s)</h3><p>Take the real part: <span class="equiv">left4(s) := Re(s)</span>.</p></article>
@@ -42,24 +42,24 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 </div>
 </section>
 <section id="equivalence"><div class="eyebrow">02 / Exact mathematical connection</div><h2>Two expressions, one proposition</h2>
-<div class="formula"><small>Our projection form</small><div class="equiv">Z = left5(Z)</div></div>
+<div class="formula"><small>Fixed-point formulation</small><div class="equiv">Z = left5(Z)</div></div>
 <div class="formula"><small>Conventional RH form</small><div class="equiv">∀s ∈ ℂ, (ζ(s) = 0 ∧ 0 &lt; Re(s) &lt; 1) → Re(s) = ½</div></div>
-<p>Where <code>left5(Z)</code> is defined as the subset of <code>Z</code> whose elements have real part ½, the equality means every element of <code>Z</code> satisfies that condition. Unfolding the definitions establishes equivalence between these two expressions. This does not establish that either equivalent proposition is true.</p>
+<p>By definition, <code>left5(Z)</code> consists of the members of <code>Z</code> with real part ½. The set equality holds exactly when every member of <code>Z</code> satisfies that condition. Establishing the equality itself remains the mathematical obligation of this formulation.</p>
 <p class="note">The equivalence above is definitional. Mathlib’s exact <code>RiemannHypothesis</code> excludes the trivial zeros and the point 1 explicitly. Its total zeta function assigns a nonzero value at 1. The companion uses two existing Mathlib zero-location results to bridge the forms, with matching zeta-function definitions and quantifiers.</p>
 </section>
-<section id="v3-registration"><div class="eyebrow">Manuscript v3 · Registry acceptance</div><h2>Accepted and registered</h2><p>On January 1, 2027, Dan Hawkley independently ran all 414 RLT regression tests on the pinned registry candidate, with zero failures. The registry was merged into main preserving the accepted manuscript commit. The 12-page PDF is the accepted revision 2; the S6/S7-R1 boundaries and the v2 source of record remain unchanged.</p><p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/88bef1f5bd471529ec7419f8e7669fe677d42a96/research/rlt-rh-001/V3-REGISTRY-ACCEPTANCE.md">Registry acceptance</a><a href="https://github.com/thinkthoughts/rlt/pull/27">Merged PR #27</a><a href="https://translatepi.ai/rh-v2.pdf">Archived version 2</a></p></section>
-<section id="idempotence"><div class="eyebrow">Math note 01</div><h2>Idempotence is not the RH fixed point</h2>
-<p>Let C = {s ∈ ℂ : Re(s) = ½} and P(A) = left5(A) = A ∩ C. This is set selection: it retains members already on the critical line; it does not move a complex number to the line.</p>
+<section id="v3-registration"><div class="eyebrow">Manuscript v3 · Registry acceptance</div><h2>Accepted and registered</h2><p>On January 1, 2027, independent VPS regression of the pinned registry candidate returned 414/414 PASS. The registry merge preserves the accepted manuscript commit. The 12-page PDF is the accepted revision 2, with the S6/S7-R1 boundaries and v2 source of record preserved.</p><p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/88bef1f5bd471529ec7419f8e7669fe677d42a96/research/rlt-rh-001/V3-REGISTRY-ACCEPTANCE.md">Registry acceptance</a><a href="https://github.com/thinkthoughts/rlt/pull/27">Merged PR #27</a><a href="https://translatepi.ai/rh-v2.pdf">Archived version 2</a><a href="https://github.com/thinkthoughts/rlt/blob/ad45e3d4956ee4969266546e4480a7cd510fef16/research/rlt-rh-001/V3-PUBLICATION.md">Publication receipt</a></p></section>
+<section id="idempotence"><div class="eyebrow">Math note 01</div><h2>Idempotence and the RH fixed point</h2>
+<p>Let C = {s ∈ ℂ : Re(s) = ½} and P(A) = left5(A) = A ∩ C. The operation retains members of A already on the critical line, preserving their complex values.</p>
 <div class="cols">
 <article class="panel"><h3>Idempotence · Every set</h3><div class="formula" style="margin:16px 0;padding:14px"><span class="equiv">P(P(A)) = P(A)</span></div><p>Applying the same selection twice changes nothing after the first pass, because (A ∩ C) ∩ C = A ∩ C. This is unconditional.</p></article>
-<article class="panel"><h3>Fixed point · The zero set Z</h3><div class="formula" style="margin:16px 0;padding:14px"><span class="equiv">Z = P(Z) ⇔ RH</span></div><p>The original set of strip zeros must already satisfy the critical-line constraint. This is the accepted formal equivalence, not a proof of RH.</p></article>
+<article class="panel"><h3>Fixed point · The zero set Z</h3><div class="formula" style="margin:16px 0;padding:14px"><span class="equiv">Z = P(Z) ⇔ RH</span></div><p>The fixed-point assertion holds precisely when every member of Z lies on the critical line.</p></article>
 </div>
-<p>For an arbitrary set A = {¼, ½} (embedded in ℂ), the first selection gives {½}, and the second gives {½} again. The selector is idempotent even though A is not a fixed point. This example makes no claim about zeta zeros.</p>
-<p class="note">The general idempotence result is an elementary mathematical corollary of the frozen definition, not a separately registered or independently replayed S6 theorem. The scope-qualified acceptance of R3 is unchanged, including the strict OxiLean comparison failure and deferred full RLT-RV assurance.</p>
+<p>For an arbitrary set A = {¼, ½} (embedded in ℂ), the first selection gives {½}, and the second gives {½} again. Thus P(P(A)) = P(A), while A ≠ P(A). The example concerns an arbitrary set of complex numbers.</p>
+<p class="note">General idempotence follows by elementary deduction from the frozen definition. It is documented separately from the twelve S6 replay targets. The scope-qualified acceptance of R3, strict OxiLean comparison failure and deferred full RLT-RV assurance remain in force.</p>
 <p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/917c932bf3b0e5be418aa733a0a38c373d709a1f/research/rlt-rh-001/MATH-NOTE-01.md">Read Math Note 01 and proof</a><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">S6 acceptance record</a><a href="https://github.com/thinkthoughts/rlt/blob/deb7485f1ee8e0cc8119ec158bdd59569ef3f939/research/rlt-rh-001/S7-ACCEPTANCE.md">S7 registry and regression acceptance</a></p>
 </section>
 <section id="complementary-selectors"><div class="eyebrow">Math note 02 · 1 January 2027</div><h2>Complementary selectors (sister objects)</h2>
-<p>Let C be the critical line and P(A) = A ∩ C. Introduce its complementary selector Q(A) = A ∖ P(A) = A ∩ C<sup>c</sup>. Dan Hawkley calls Q the sister object to P: each selector retains one of two disjoint parts of the input set.</p>
+<p>Let C be the critical line and P(A) = A ∩ C. Define Q(A) = A ∖ P(A) = A ∩ C<sup>c</sup>, where C<sup>c</sup> is the complement of C in ℂ. We call Q the complementary selector, or <em>sister object</em>, of P. Together, the two selectors partition A into disjoint subsets.</p>
 <div class="cols"><article class="panel"><h3>Partition</h3><div class="formula" style="margin:16px 0;padding:14px"><span class="equiv">A = P(A) ⊔ Q(A)</span></div><p>Every member belongs to exactly one of the two outputs.</p></article><article class="panel"><h3>Composition</h3><p>P ∘ P = P, Q ∘ Q = Q</p><p>P ∘ Q = Q ∘ P = E, where E(A) = ∅.</p><p>These are set-map identities for every input.</p></article></div>
 <div class="formula"><small>RH-specific complementary formulation</small><div class="equiv">Q(Z) = ∅ ⇔ RH</div></div>
 <p>The partition makes Q(Z) = ∅ equivalent to Z = P(Z); R3 connects the latter to Mathlib's exact RH statement. Establishing emptiness of Q(Z) is the open mathematical obligation. In particular P(Q(Z)) = ∅ holds for every Z, including a Z with nonempty Q(Z).</p>
@@ -68,37 +68,37 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 <p>At Lean 4.37.1 and Mathlib <a href="https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"><code>58f6e1a</code></a>, the companion establishes the following theorem in the namespace <code>RLT.RH001</code>.</p>
 <div class="formula"><small>R3 · <a href="https://github.com/thinkthoughts/rlt/blob/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion/RLTRH001/Bridge.lean">Frozen Lean source</a></small><pre style="font:1rem/1.6 ui-monospace,monospace;margin:0;white-space:pre;overflow-x:auto"><code>theorem R3 : Z = left5 Z ↔ RiemannHypothesis :=
   R4 riemannZeta zeta_N1 zeta_N2</code></pre></div>
-<p>R4 is a bridge for arbitrary functions satisfying two zero-location conditions. It does not depend on zeta or RH. Instantiating it with Mathlib’s zeta function and its registered zero-location theorems proves R3. The amended controls include functions with zeros off the critical line, so the bridge does not assume RH.</p>
+<p>R4 is a general bridge for arbitrary functions satisfying the two registered zero-location conditions N1 and N2. Its audited dependency closure is independent of the zeta function and RH. Instantiating R4 with Mathlib’s zeta function and its registered zero-location theorems establishes R3. The amended controls include functions with zeros off the critical line.</p>
 <table class="compare"><thead><tr><th>Our formulation</th><th>Checked Lean correspondence</th></tr></thead><tbody>
 <tr><td>left4</td><td>The real-part map <code>Complex.re</code>.</td></tr>
 <tr><td>Z</td><td>The open critical-strip zeros of Mathlib’s <code>riemannZeta</code>.</td></tr>
 <tr><td>left5</td><td>Selection of members of any set of complex numbers satisfying the critical-line condition.</td></tr>
 <tr><td>lift5</td><td>The predicate that the real part equals one half.</td></tr>
-<tr><td>Z = left5(Z)</td><td>Equivalent to the exact Mathlib <code>RiemannHypothesis</code> declaration, with no extra hypothesis.</td></tr>
+<tr><td>Z = left5(Z)</td><td>Unconditionally equivalent to Mathlib’s exact <code>RiemannHypothesis</code> declaration.</td></tr>
 <tr><td>RLT record</td><td>Frozen written source, definitions, declaration identity, proof dependencies, and checker evidence.</td></tr>
 </tbody></table>
-<p class="note">The definitions are specific to RLT-RH-001; shared names alone do not establish correspondence with other RLT definitions.</p>
+<p class="note">The definitions are local to RLT-RH-001. Correspondence with other RLT definitions requires an explicit comparison of their types and meanings.</p>
 </section>
 <section id="roadmap"><div class="eyebrow">04 / Independent replay</div><h2>What was checked</h2>
 <p>The frozen developer candidate <code>e558a76</code> was reproduced on an independent Linux VPS. The acceptance record <code>6603f378</code> binds the replay to the registered source, statements and export digests.</p>
 <table class="compare"><thead><tr><th>Check</th><th>Independent result</th></tr></thead><tbody>
 <tr><td>Lean statements</td><td>12 of 12; exact statement identities reproduced.</td></tr>
-<tr><td>Amended controls</td><td>33 of 33 as predicted; no deviations.</td></tr>
+<tr><td>Amended controls</td><td>33 of 33 as predicted; zero deviations.</td></tr>
 <tr><td>OxiLean</td><td>59,745 solution records verified; zero rejected or unsupported.</td></tr>
-<tr><td>Nanoda</td><td>61,897 solution declarations verified. Separate reviewer coverage checks of solution, controls and submissions matched 185,865 declaration verdicts with no missing, extra, duplicate or nonverified entries.</td></tr>
-<tr><td>Lean comparator</td><td>Successful statement and axiom checks; supplementary run without its sandbox.</td></tr>
+<tr><td>Nanoda</td><td>61,897 solution declarations verified. Separate reviewer coverage checks of solution, controls and submissions matched 185,865 declaration verdicts with zero missing, extra, duplicate or nonverified entries.</td></tr>
+<tr><td>Lean comparator</td><td>Successful statement and axiom checks; supplementary comparator run was unsandboxed.</td></tr>
 <tr><td>Evidence integrity</td><td>All 49 sealed files verified; challenge and solution export digests reproduced exactly.</td></tr>
 </tbody></table>
 <p><strong>Accepted axioms:</strong> <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>, checked by statement in the companion audit.</p>
 <p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">Read the complete acceptance and limitations</a><a href="https://github.com/thinkthoughts/rlt/blob/5d63de7e78f6825aa19b45086c1854c2af28e185/research/rlt-rh-001/REPORT.md">Developer report</a><a href="https://github.com/thinkthoughts/rlt/blob/d737f9d9585041fbc6d148c4f1fb8b18611faf06/research/rlt-rh-001/REGISTRATION.md">Original preregistration</a></p>
 </section>
-<section id="boundaries"><div class="eyebrow">05 / Results and scope</div><h2>What this establishes — and what it does not</h2>
+<section id="boundaries"><div class="eyebrow">05 / Results and scope</div><h2>Results and remaining obligations</h2>
 <div class="cols">
 <article class="panel"><h3>Accepted correspondence</h3><p>The manuscript’s equality is equivalent to Mathlib’s exact RH proposition. The independent replay and amended controls are accepted within the registered scope.</p></article>
-<article class="panel"><h3>RH itself</h3><p>RLT-RH-001 proves neither side of the equivalence. External RH proof claims are separate research records; they were not used or independently replayed by this companion.</p></article>
+<article class="panel"><h3>RH itself</h3><p>The remaining mathematical obligation within this investigation is to establish the truth of the equivalent propositions. The companion and replay concern the registered local correspondence; external RH proof claims belong to separate research records, outside this companion’s source dependencies and replay subject.</p></article>
 </div>
 <p><strong>Retained limits:</strong> OxiLean’s strict comparison remains FAIL / NOT ESTABLISHED (five records differ in generated bound-variable names; the separate Lean comparator succeeded). The deliberately interrupted run remains BLOCKED. The RLT-RV adapter missed planted axiom-identity and literal-dependency defects A04 and A05. Full RLT-RV assurance awaits RV-DEV-017, RV-DEV-018 and applicable remaining gates. The replay engines share Lean’s exporter and elaborator.</p>
-<p class="note">The acceptance is scope-qualified, not a general validation of every checker or an expansion of the RLT kernel. The registered source and frozen evidence remain unchanged.</p>
+<p class="note">The acceptance applies to the registered correspondence and independently reproduced evidence. General checker validation remains a separate assurance obligation. The RLT kernel, registered source and frozen evidence are preserved.</p>
 <p class="links"><a href="https://formalize.now/RH">Formal verification reading point</a><a href="https://carbondioxide.now/RH">Physical correspondence reading point</a><a href="https://sister.now/research.html">Decentralized research directory</a><a href="https://github.com/thinkthoughts/rlt-rv">RLT-RV</a></p>
 </section>
 <section id="sources"><div class="eyebrow">Sources / Verification</div><h2>Read the originals</h2>
@@ -110,6 +110,6 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 <p><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">RLT-RH-001 — independent acceptance record (December 29, 2026)</a></p>
 <p><a href="https://github.com/thinkthoughts/rlt/tree/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion">Frozen Lean companion and challenge</a></p>
 <p><a href="https://github.com/thinkthoughts/rlt/blob/5d63de7e78f6825aa19b45086c1854c2af28e185/research/rlt-rh-001/REPORT.md">Developer report and replay evidence</a></p>
-<p class="note">The v2 manuscript remains unchanged. The RLT-RH-001 record supplies the formal correspondence and scope-qualified independent acceptance proposed in that manuscript.</p>
+<p class="note">Version 2 preserves the original written source; version 3 presents the accepted correspondence and verification record with the additional mathematical exposition.</p>
 </section>
-</main><footer>translatepi.ai / RH · RLT Reading Level Test · RLT-RH-001 correspondence · Updated December 29, 2026</footer></body></html>
+</main><footer>translatepi.ai / RH · RLT Reading Level Test · RLT-RH-001 correspondence · Updated January 1, 2027</footer></body></html>
