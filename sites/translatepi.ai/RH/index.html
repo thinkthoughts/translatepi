@@ -19,11 +19,11 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 </div>
 <article class="manuscript" aria-labelledby="manuscript-title">
   <div class="manuscript-copy">
-    <div class="tag">Research manuscript · Version 2 · November 22, 2026</div>
+    <div class="tag">Research manuscript · Version 3 · Accepted December 31, 2026</div>
     <h2 id="manuscript-title">A Structural Reformulation of the Riemann Hypothesis via Invariance and Projection</h2>
-    <p>A reformulation of RH, not a proof of RH. Includes the proposed Lean correspondence and RLT source record.</p>
+    <p>A reformulation of RH, not a proof of RH. The accepted revision includes the exact Lean correspondence, verification scope, idempotence and supplementary developer checks. Version 2 remains the source of record for the frozen Lean statements.</p>
   </div>
-  <a class="pdf-link" href="https://translatepi.ai/rh.pdf">Read manuscript (PDF)</a>
+  <a class="pdf-link" href="https://translatepi.ai/rh.pdf">Read v3 manuscript (PDF)</a>
 </article>
 <div aria-label="Three parts of the comparison" class="path">
 <article class="panel"><div class="tag">Our writing</div><h3>Invariance + projection</h3><p>Our definitions of <code>left4</code>, <code>left5</code> and <code>lift5</code> select zeros on the critical line.</p></article>
@@ -32,7 +32,7 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 </div>
 <div class="status" id="acceptance"><b>RLT-RH-001 · Scope-qualified independent acceptance · December 29, 2026</b><p>Lean proves <strong style="display:inline;letter-spacing:normal">Z = left5(Z) ↔ RiemannHypothesis</strong> without assuming RH. Independent Linux VPS replay reproduced all 12 registered statements and 33 amended controls, with zero deviations. This is an equivalence of propositions, not a proof of RH itself. Full RLT-RV assurance remains deferred.</p><p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/6603f3780817bebddbff7a82828c451d7dfde558/research/rlt-rh-001/ACCEPTANCE.md">Independent acceptance record</a><a href="https://github.com/thinkthoughts/rlt/blob/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion/RLTRH001/Bridge.lean">Read theorem R3 in Lean</a><a href="https://github.com/thinkthoughts/rlt/tree/e558a7640abb811b8ea940d86c0dd0340ba32cf3/research/rlt-rh-001/companion">Frozen companion</a></p></div>
 <section id="our-rh"><div class="eyebrow">01 / The paper</div><h2>What we already wrote</h2>
-<p>In <a href="https://translatepi.ai/rh.pdf"><em>A Structural Reformulation of the Riemann Hypothesis via Invariance and Projection</em></a> (version 2), we introduced three names for operations on complex numbers and the nontrivial zeros of the zeta function. The manuscript establishes a structural reformulation and an elementary equivalence argument for the critical-strip statement, not a proof of RH itself.</p>
+<p>In <a href="https://translatepi.ai/rh-v2.pdf"><em>A Structural Reformulation of the Riemann Hypothesis via Invariance and Projection</em></a> (version 2), we introduced three names for operations on complex numbers and the nontrivial zeros of the zeta function. The manuscript establishes a structural reformulation and an elementary equivalence argument for the critical-strip statement, not a proof of RH itself.</p>
 <div class="formula"><small>Nontrivial zeros</small><div class="equiv">Z = { s ∈ ℂ : ζ(s) = 0 and 0 &lt; Re(s) &lt; 1 }</div></div>
 <div class="cols">
 <article class="panel"><h3>left4(s)</h3><p>Take the real part: <span class="equiv">left4(s) := Re(s)</span>.</p></article>
@@ -47,6 +47,7 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 <p>Where <code>left5(Z)</code> is defined as the subset of <code>Z</code> whose elements have real part ½, the equality means every element of <code>Z</code> satisfies that condition. Unfolding the definitions establishes equivalence between these two expressions. This does not establish that either equivalent proposition is true.</p>
 <p class="note">The equivalence above is definitional. Mathlib’s exact <code>RiemannHypothesis</code> excludes the trivial zeros and the point 1 explicitly. Its total zeta function assigns a nonzero value at 1. The companion uses two existing Mathlib zero-location results to bridge the forms, with matching zeta-function definitions and quantifiers.</p>
 </section>
+<section id="v3-registration"><div class="eyebrow">Manuscript v3 · Registry acceptance</div><h2>Accepted and registered</h2><p>On January 1, 2027, Dan Hawkley independently ran all 414 RLT regression tests on the pinned registry candidate, with zero failures. The registry was merged into main preserving the accepted manuscript commit. The 12-page PDF is the accepted revision 2; the S6/S7-R1 boundaries and the v2 source of record remain unchanged.</p><p class="links"><a href="https://github.com/thinkthoughts/rlt/blob/88bef1f5bd471529ec7419f8e7669fe677d42a96/research/rlt-rh-001/V3-REGISTRY-ACCEPTANCE.md">Registry acceptance</a><a href="https://github.com/thinkthoughts/rlt/pull/27">Merged PR #27</a><a href="https://translatepi.ai/rh-v2.pdf">Archived version 2</a></p></section>
 <section id="idempotence"><div class="eyebrow">Math note 01</div><h2>Idempotence is not the RH fixed point</h2>
 <p>Let C = {s ∈ ℂ : Re(s) = ½} and P(A) = left5(A) = A ∩ C. This is set selection: it retains members already on the critical line; it does not move a complex number to the line.</p>
 <div class="cols">
@@ -101,7 +102,8 @@ main{padding-top:72px;padding-bottom:80px}.eyebrow{font-size:.77rem;letter-spaci
 <p class="links"><a href="https://formalize.now/RH">Formal verification reading point</a><a href="https://carbondioxide.now/RH">Physical correspondence reading point</a><a href="https://sister.now/research.html">Decentralized research directory</a><a href="https://github.com/thinkthoughts/rlt-rv">RLT-RV</a></p>
 </section>
 <section id="sources"><div class="eyebrow">Sources / Verification</div><h2>Read the originals</h2>
-<p><a href="https://translatepi.ai/rh.pdf">Our manuscript — Version 2 (PDF)</a></p>
+<p><a href="https://translatepi.ai/rh-v3.pdf">Our manuscript — Version 3 (accepted PDF)</a> · <a href="https://translatepi.ai/rh-v2.pdf">Version 2 (preserved source of record)</a></p>
+<p><a href="https://github.com/thinkthoughts/rlt/blob/88bef1f5bd471529ec7419f8e7669fe677d42a96/research/rlt-rh-001/V3-REGISTRY-ACCEPTANCE.md">V3 registry acceptance and VPS regression</a> · <a href="https://github.com/thinkthoughts/rlt/pull/27">Registry merge PR #27</a></p>
 <p><a href="https://github.com/thinkthoughts/rlt/blob/main/docs/RLT-ROADMAP-001.md">RLT roadmap — milestone M-G</a></p>
 <p><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean and Mathlib community statement</a></p>
 <p><a href="https://www.claymath.org/millennium/Riemann-Hypothesis/">Clay Mathematics Institute: the RH problem</a></p>
